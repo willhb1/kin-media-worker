@@ -12,6 +12,9 @@
 	},
 	"env": {
 		"dev": {
+			"vars": {
+				"ORIGIN_BASE_URL": "https://pub-2d527b29b54d47d1a72d6e2647d87616.r2.dev"
+			},
 			"r2_buckets": [
 				{
 					"binding": "MEDIA_BUCKET",
@@ -27,6 +30,9 @@
 			]
 		},
 		"production": {
+			"vars": {
+				"ORIGIN_BASE_URL": "https://pub-b05a7952c7844fd09edcc46dbbc36bac.r2.dev"
+			},
 			"r2_buckets": [
 				{
 					"binding": "MEDIA_BUCKET",
